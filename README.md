@@ -6,7 +6,7 @@
 This analysis evaluates sales performance over the past four years, identifying key trends, challenges, and opportunities.
 Total Sales: $2.29 million
 Average Annual Growth: 59.36%
-Most Profitable Category: Office Supplies
+Most Profitable Category: Technology
 Highest Losses: Furniture (due to heavy discounting)
 Seasonal Trend: Sales peak in Q4 each year, indicating strong seasonal demand.
 
