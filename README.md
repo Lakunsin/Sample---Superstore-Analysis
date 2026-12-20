@@ -24,7 +24,7 @@ Top 3 Revenue-Generating States: California, New York, Washington
 Most Profitable Segment: Consumer
 
 # Discount & Profitability Impact
-99.65% of sales with a discount resulted in losses.
+36.01% of sales with a discount resulted in losses.
 
 ## Recommendations
 Reduce discounts on low-margin products to improve profitability.
